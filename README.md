@@ -1,32 +1,62 @@
-<div align="center">
+<table>
+<tr>
+<td width="42%" valign="middle">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="retrato_oscuro.svg">
+  <source media="(prefers-color-scheme: light)" srcset="retrato_claro.svg">
+  <img alt="Retrato dibujado con notas sobre un pentagrama" src="retrato_claro.svg" width="100%">
+</picture>
+
+</td>
+<td valign="top">
 
 # Julián Mendelewicz
 
-**Datos con mirada de ciencias sociales** · Argentina 🇦🇷
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/julian-mendelewicz/)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:jmendelewicz02@gmail.com)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/julian-mendelewicz/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jmendelewicz02@gmail.com)
+Soy licenciado en Ciencias Antropológicas por la Facultad de Filosofía y Letras de la UBA y me formé en ciencia de datos en la diplomatura de [Humai](https://humai.lat).
 
-</div>
+En el equipo de investigación Niñez Plural (UBA / CONICET) desarrollé un [modelo basado en agentes](https://github.com/jmendelewicz/adulto-centrismo-ABM) sobre el adultocentrismo y la agencia de las niñeces. En Humai comparé un modelo causal bayesiano con XGBoost para predecir incendios en la Pampa argentina.
 
-Vengo de la antropología y trabajo con datos. Me interesa lo que pasa entre las dos cosas: medir bien, explicar por qué pasa lo que pasa y contarlo de forma que alguien pueda decidir con eso. Escribo modelos causales, armo pipelines y, cuando hace falta, también la app que los muestra.
+Trabajo con inferencia causal y bayesiana, pipelines de datos en la nube y análisis de datos públicos sobre justicia, educación y lenguas indígenas.
+
+</td>
+</tr>
+</table>
 
 ## Proyectos
 
-**Modelos y predicción**
+### Modelos y predicción
 
-- **AlertaFuego**: predicción diaria de focos de incendio en la Pampa argentina sobre una grilla de 10 km (4.201 celdas, NOAA-20 VIIRS). Compara un modelo causal bayesiano (PyMC) contra XGBoost con reglas escritas antes de mirar los resultados. Con pocos datos, el modelo causal gana. Pipeline en Databricks y paper de 23 páginas.
-- **La generación que viene**: los próximos alumnos ya nacieron. Con la caída de nacimientos (−46,8 % entre 2014 y 2024) anticipa el ingreso a primer grado en 486 departamentos, con un error mediano de 5,5 %. Concurso Contar con Datos.
+**AlertaFuego** · ¿Cuándo un modelo causal explícito iguala a XGBoost? Predicción diaria de detecciones de fuego en la Pampa argentina y dos regiones vecinas, sobre una grilla de 10 km. Con todos los años de datos gana XGBoost. El modelo causal solo le gana cuando tiene que extrapolar a una estación que no vio al entrenar. Reglas escritas antes de mirar los resultados, pipeline en Databricks y paper de 23 páginas.
+<br><sub>Python · PyMC · XGBoost · Databricks · DuckDB</sub>
 
-**Producto y datos**
+**La generación que viene** · Los próximos alumnos ya nacieron. Con la caída de nacimientos, −46,8 % entre 2014 y 2024, anticipa el ingreso a primer grado en 486 departamentos con un error mediano de 5,5 %. Incluye un explorador interactivo por departamento.
+<br><sub>Python · series de tiempo · visualización</sub>
 
-- **[PlayInsights](https://github.com/jmendelewicz/apps-review-insights)**: convierte miles de reseñas de Google Play en decisiones de producto. Sentimiento con BERT multilingüe, análisis con Gemini, dashboard en Streamlit y API en FastAPI. 500 reseñas de 4 países en unos 35 segundos. [Demo](https://jmendel19-playinsights.streamlit.app/) · [API](https://jmendel19-playinsights-api.hf.space/docs)
-- **Reino Analytics**: pipeline end-to-end de métricas de YouTube. Ingesta con Python en Cloud Run, landing en Cloud Storage, BigQuery particionado y transformaciones con Dataform, todo con CI en GitHub Actions.
+### Análisis de datos públicos
 
-**Ciencias sociales computacionales**
+**Indemnizaciones civiles según el sexo de la víctima** · ¿Los montos que fija la justicia civil nacional difieren según el sexo de la víctima? 31.826 sentencias de la base pública de cuantificación de daños, con descarga automática, base DuckDB por capas y regresiones con controles por incapacidad, edad, capacitación y tipo de hecho. Informe de 13 páginas.
+<br><sub>Python · scraping · DuckDB · statsmodels · LaTeX</sub>
 
-- **[adulto-centrismo-ABM](https://github.com/jmendelewicz/adulto-centrismo-ABM)**: modelo basado en agentes en NetLogo para simular el adultocentrismo y la agencia de las niñeces. Desarrollado en el equipo Niñez Plural (UBA / CONICET).
-- **Acá se habla**: quién habla hoy una lengua indígena en Argentina según el Censo 2022. El promedio nacional esconde pueblos donde los jóvenes hablan treinta puntos más que sus abuelos y otros donde hablan treinta y cinco menos.
+**Acá se habla** · Quién habla hoy una lengua indígena en Argentina según el Censo 2022. El promedio nacional esconde pueblos donde los jóvenes hablan treinta puntos más que sus abuelos y otros donde hablan treinta y cinco menos. Mapa interactivo por departamento.
+<br><sub>Python · datos censales · mapas</sub>
+
+**[adulto-centrismo-ABM](https://github.com/jmendelewicz/adulto-centrismo-ABM)** · Modelo basado en agentes para simular el adultocentrismo y la agencia de las niñeces. Desarrollado en el equipo Niñez Plural (UBA / CONICET).
+<br><sub>NetLogo · modelado basado en agentes</sub>
+
+### Ingeniería de datos y BI
+
+**Reino Analytics** · Pipeline diario de métricas de YouTube en Google Cloud. Un job en Cloud Run consulta la API y deja la copia cruda en Cloud Storage, BigQuery la carga y Dataform la convierte en una tabla semanal con controles de calidad. CI/CD con GitHub Actions.
+<br><sub>Python · Cloud Run · BigQuery · Dataform · GitHub Actions</sub>
+
+**Ventas frente a objetivos en Power BI** · Caso de estudio de una prueba técnica de BI. Modelo estrella, medidas DAX de pacing y cumplimiento a la fecha para comparar una venta diaria con un objetivo mensual sin hacer trampa con las fechas, y un tablero en dos niveles. Con datos sintéticos.
+<br><sub>Power BI · DAX · Power Query</sub>
+
+**PlayInsights** · Convierte miles de reseñas de Google Play en decisiones de producto. Sentimiento con BERT multilingüe, análisis con Gemini, dashboard en Streamlit y API en FastAPI. [Demo](https://jmendel19-playinsights.streamlit.app/)
+<br><sub>Python · Transformers · Gemini · Streamlit · FastAPI</sub>
 
 ## Con qué trabajo
 
@@ -42,15 +72,6 @@ Vengo de la antropología y trabajo con datos. Me interesa lo que pasa entre las
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
 
-Inferencia causal y bayesiana · machine learning · ingeniería de datos · visualización · modelado basado en agentes
-
-## Formación
-
-Antropología · Diplomatura en ciencia de datos en [Humai](https://humai.lat) · Investigación en el equipo Niñez Plural (UBA / CONICET)
-
----
-
-<div align="center">
-<sub>Si algo de esto te sirve o querés charlar de datos y ciencias sociales, escribime.</sub>
-</div>
+Inferencia causal y bayesiana · machine learning · ingeniería de datos · scraping · visualización · modelado basado en agentes
