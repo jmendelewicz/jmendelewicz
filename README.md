@@ -1,30 +1,21 @@
-<table>
-<tr>
-<td width="42%" valign="middle">
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="retrato_oscuro.svg">
   <source media="(prefers-color-scheme: light)" srcset="retrato_claro.svg">
-  <img alt="Retrato dibujado con notas sobre un pentagrama" src="retrato_claro.svg" width="100%">
+  <img align="left" alt="Retrato dibujado con notas sobre un pentagrama" src="retrato_claro.svg" width="340">
 </picture>
-
-</td>
-<td valign="top">
 
 # Julián Mendelewicz
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/julian-mendelewicz/)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:jmendelewicz02@gmail.com)
 
-Soy licenciado en Ciencias Antropológicas por la Facultad de Filosofía y Letras de la UBA y me formé en ciencia de datos en la diplomatura de [Humai](https://humai.lat).
+Soy licenciado en Ciencias Antropológicas por la Facultad de Filosofía y Letras de la Universidad de Buenos Aires y me formé en ciencia de datos en la diplomatura de [Humai](https://humai.lat).
 
-En el equipo de investigación Niñez Plural (UBA / CONICET) desarrollé un [modelo basado en agentes](https://github.com/jmendelewicz/adulto-centrismo-ABM) sobre el adultocentrismo y la agencia de las niñeces. En Humai comparé un modelo causal bayesiano con XGBoost para predecir incendios en la Pampa argentina.
+En el equipo de investigación Niñez Plural (UBA / CONICET) desarrollé un [modelo basado en agentes](https://github.com/jmendelewicz/adulto-centrismo-ABM) que simula el adultocentrismo y la agencia de las niñeces. Para el trabajo final de Humai comparé un modelo causal bayesiano con XGBoost para predecir incendios en la Pampa argentina, con las reglas de evaluación escritas antes de ver los resultados.
 
-Trabajo con inferencia causal y bayesiana, pipelines de datos en la nube y análisis de datos públicos sobre justicia, educación y lenguas indígenas.
+Trabajo con inferencia causal y bayesiana, pipelines de datos en la nube y análisis de datos públicos, en temas como la justicia civil, la demografía escolar y las lenguas indígenas.
 
-</td>
-</tr>
-</table>
+<br clear="left">
 
 ## Proyectos
 
